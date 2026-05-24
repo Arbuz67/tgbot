@@ -1,0 +1,50 @@
+INFO:apscheduler.scheduler:Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO:apscheduler.scheduler:Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO:apscheduler.scheduler:Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO:apscheduler.scheduler:Added job "process_booking_reminders" to job store "default"
+INFO:apscheduler.scheduler:Added job "request_reviews_for_recent_visits" to job store "default"
+INFO:apscheduler.scheduler:Added job "send_weekly_reengagement" to job store "default"
+INFO:apscheduler.scheduler:Scheduler started
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @botinok6767_bot id=8910446136 - 'Booking_bot'
+INFO:aiogram.event:Update id=558324887 is handled. Duration 280 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324888 is handled. Duration 125 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324889 is handled. Duration 202 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324890 is handled. Duration 172 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324891 is handled. Duration 156 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324892 is handled. Duration 328 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324893 is handled. Duration 359 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324894 is handled. Duration 139 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324895 is handled. Duration 77 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324896 is handled. Duration 155 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324897 is handled. Duration 93 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324898 is handled. Duration 234 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324899 is handled. Duration 171 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324900 is handled. Duration 139 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324901 is handled. Duration 172 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324902 is handled. Duration 171 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324903 is handled. Duration 218 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324904 is handled. Duration 125 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324905 is handled. Duration 93 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324906 is handled. Duration 140 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324907 is handled. Duration 141 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324908 is handled. Duration 139 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324909 is handled. Duration 156 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324910 is not handled. Duration 0 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324911 is handled. Duration 265 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324912 is handled. Duration 296 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324913 is handled. Duration 94 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324914 is handled. Duration 438 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324915 is handled. Duration 1905 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324916 is handled. Duration 77 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324917 is handled. Duration 125 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324918 is handled. Duration 202 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324919 is handled. Duration 140 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324920 is handled. Duration 140 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324921 is handled. Duration 327 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324922 is handled. Duration 125 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324923 is handled. Duration 94 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324924 is handled. Duration 77 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324925 is handled. Duration 140 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324926 is handled. Duration 110 ms by bot id=8910446136
+INFO:aiogram.event:Update id=558324927 is handled. Duration 297 ms by bot id=8910446136
