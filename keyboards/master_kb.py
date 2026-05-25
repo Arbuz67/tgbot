@@ -13,6 +13,7 @@ def master_main_keyboard() -> ReplyKeyboardMarkup:
             [KeyboardButton(text="Управление услугами")],
             [KeyboardButton(text="Настроить рабочие часы")],
             [KeyboardButton(text="Портфолио")],
+            [KeyboardButton(text="➕ Добавить портфолио")],
             [KeyboardButton(text="Статистика")],
             [KeyboardButton(text="Заметки о клиенте")],
         ],
