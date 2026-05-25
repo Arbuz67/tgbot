@@ -44,7 +44,10 @@ def load_config() -> Config:
         raise ValueError("Переменная BOT_TOKEN не задана в .env")
 
     admin_ids = ADMIN_IDS if ADMIN_IDS else _parse_admin_ids(os.getenv("ADMIN_IDS", ""))
-    database_path = os.getenv("DATABASE_PATH", "bot.db").strip() or "bot.db"
+    database_path = (os.getenv("DATABASE_PATH", "") or "").strip()
+    if not database_path:
+        volume_mount_path = (os.getenv("RAILWAY_VOLUME_MOUNT_PATH", "") or "").strip().rstrip("/\\")
+        database_path = f"{volume_mount_path}/bot.db" if volume_mount_path else "bot.db"
     timezone = os.getenv("TIMEZONE", "Europe/Moscow").strip() or "Europe/Moscow"
     reminder_interval_minutes = int(os.getenv("REMINDER_INTERVAL_MINUTES", "30"))
     appointment_address = (
